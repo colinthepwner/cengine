@@ -1,0 +1,7 @@
+__pycache__/
+node_modules/
+*.pyc
+maps/*.map
+maps/*.prt
+maps/*.lin
+.claude/

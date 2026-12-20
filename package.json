@@ -1,0 +1,11 @@
+{
+  "name": "cengine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.js",
+    "open": "node serve.js --open",
+    "compile": "node tools/compile.js"
+  }
+}
